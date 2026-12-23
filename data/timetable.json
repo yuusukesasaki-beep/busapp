@@ -1,17 +1,19 @@
 {
-  "generated_at": "2026-12-23T07:42:10+09:00",
+  "generated_at": "2026-12-24T07:30:43+09:00",
   "sources": {
     "toei": {
       "status": "ok",
-      "fetched_at": "2026-12-23T07:42:10+09:00"
+      "fetched_at": "2026-12-24T07:30:43+09:00"
     },
     "brt": {
-      "status": "ok",
-      "fetched_at": "2026-12-23T07:42:10+09:00"
+      "fetched_at": "2026-12-23T07:42:10+09:00",
+      "status": "stale",
+      "note": "東京BRTの取得に失敗したため前回データ",
+      "error": "HTTPSConnectionPool(host='tokyo-brt.co.jp', port=443): Max retries exceeded with url: /bus-stops/b33-harumi-flag (Caused by ConnectTimeoutError(<HTTPSConnection(host='tokyo-brt.co.jp', port=443) at 0x"
     },
     "harumi": {
       "status": "ok",
-      "fetched_at": "2026-12-23T07:42:10+09:00",
+      "fetched_at": "2026-12-24T07:30:43+09:00",
       "revision": "2026-07-18"
     }
   },
